@@ -130,7 +130,6 @@ Maps • Charts • Statistics
 - Applied a confidence threshold of **0.45** after empirical evaluation.
 - Validated observations against Sentinel-2 RGB imagery before interpretation.
 
-For the complete engineering rationale behind these decisions, see **DECISIONS.md**.
 
 ---
 
